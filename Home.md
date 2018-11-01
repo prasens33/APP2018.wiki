@@ -1,0 +1,131 @@
+## Overview
+---
+This integration was integrated and tested with version xx of Azure Compute
+## Azure Compute Playbook
+---
+## Use cases
+---
+
+## Configure Azure Compute on Demisto
+---
+
+1. Navigate to __Settings__ > __Integrations__ > __Servers & Services__.
+2. Search for Azure Compute.
+3. Click __Add instance__ to create and configure a new integration instance.
+You should configure the following settings:
+  * __Name__: a textual name for the integration instance.
+  * __Host URL (e.g. https://graph.microsoft.com)__
+  * __The tenant ID of the subscription__
+  * __Application ID of the Azure Active Directory Registration__
+  * __Client secret of the application__
+  * __Subscription ID for the Azure subscription__
+  * __Trust any certificate (unsecure)__
+4. Click __Test__ to validate the URLs, token, and connection.
+
+## Fetched Incidents Data
+---
+
+## Commands
+---
+You can execute these commands from the Demisto CLI, as part of an automation, or in a playbook.
+After you successfully execute a command, a DBot message appears in the War Room with the command details.
+1. azure-vm-list-instances
+2. azure-vm-start-instance
+3. azure-vm-poweroff-instance
+4. azure-vm-get-instance-details
+5. azure-vm-create-instance
+### azure-vm-list-instances
+---
+List the VM instances in the Resource Group specified
+##### Base Command
+`azure-vm-list-instances`
+##### Input
+| **Argument Name** | **Description** | **Required** |
+| --- | --- | --- |
+| resource_group | Resource Group of the VMs | True | 
+##### Context Output
+There is no context output for this command.
+##### Command Example
+##### Context Example
+##### Human Readable Output
+
+### azure-vm-start-instance
+---
+Start a specified VM in the Resource Group
+##### Base Command
+`azure-vm-start-instance`
+##### Input
+| **Argument Name** | **Description** | **Required** |
+| --- | --- | --- |
+| resource_group | Resource Group name where the VM resides  | True | 
+| virtual_machine_name | Name of the VM to start  | True | 
+##### Context Output
+There is no context output for this command.
+##### Command Example
+##### Context Example
+##### Human Readable Output
+
+### azure-vm-poweroff-instance
+---
+Stop a specified VM in the Resource Group
+##### Base Command
+`azure-vm-poweroff-instance`
+##### Input
+| **Argument Name** | **Description** | **Required** |
+| --- | --- | --- |
+| resource_group | Resource Group name where the VM resides | True | 
+| virtual_machine_name | Name of the VM to be stopped  | True | 
+##### Context Output
+There is no context output for this command.
+##### Command Example
+##### Context Example
+##### Human Readable Output
+
+### azure-vm-get-instance-details
+---
+Get the properties of a specified Virtual Machine
+##### Base Command
+`azure-vm-get-instance-details`
+##### Input
+| **Argument Name** | **Description** | **Required** |
+| --- | --- | --- |
+| resource_group | Resource group where the VM resides | True | 
+| virtual_machine_name | Name of the virtual machine whose details are needed | True | 
+##### Context Output
+There is no context output for this command.
+##### Command Example
+##### Context Example
+##### Human Readable Output
+
+### azure-vm-create-instance
+---
+Create a 2016-Datacentre Windows Server VM with DemistoUser as the Username
+##### Base Command
+`azure-vm-create-instance`
+##### Input
+| **Argument Name** | **Description** | **Required** |
+| --- | --- | --- |
+| resource_group | Resource group to create the VM | True | 
+| virtual_machine_name | Name of the virtual machine to create | True | 
+| location | Location to create the VM | True | 
+| Nic_ID | Network Interface ID to link the VM with | True | 
+##### Context Output
+There is no context output for this command.
+##### Command Example
+##### Context Example
+##### Human Readable Output
+
+
+## Additional information:
+
+## Known limitations:
+## Troubleshooting:
+
+## Possible Errors (DO NOT PUBLISH ON ZENDESK):
+* 'Error: %s\nDescription:%s' % (data.get('title'
+* 'Error: %s\n' % (response['error']['message']
+* 'Error: %s\n' % (response['error']['message']
+* 'Error: %s\n' % (response['error']['message']
+* 'Error: %s\n' % (response['error']['message']
+* 'Error: %s\n' % (response['error']['message']
+* 'Error in Authorization [%d] - %s' % (r.status_code, r.text
